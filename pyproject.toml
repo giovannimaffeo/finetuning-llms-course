@@ -1,0 +1,14 @@
+[project]
+name = "finetuning-llms-course"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "transformers>=4.30.0",
+    "torch>=2.0.0",
+    "accelerate>=0.20.0",
+    "python-dotenv>=1.2.2",
+    "jsonlines>=4.0.0",
+    "datasets>=4.8.5",
+]
